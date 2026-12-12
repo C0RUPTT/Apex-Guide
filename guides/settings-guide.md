@@ -47,6 +47,11 @@ go lower. UK pro Wacko says casual players usually run their sensitivity too hig
 one builds muscle memory faster [[Pro][redbull-wacko]]. Dignitas recommends about 20–40 cm of mouse
 movement per full 360° turn and a large mousepad [[Pro][dig-crozz]] [[Pro][dig-aim]].
 
+**Coming from Overwatch at 1600 DPI?** Multiply your Overwatch sensitivity by **0.3**
+(Overwatch turns 0.0066° per mouse count, Apex 0.022°) [[Tool][ms-conv]] [[Press][sk-conv]]. For
+example, Overwatch **2.8** becomes Apex **0.84** at 1600 DPI. That's 1344 eDPI, about 31 cm per
+360°, right next to Faide's 1360, and it keeps your muscle memory intact.
+
 | Setting | Value | Who |
 |---|---|---|
 | Mouse acceleration | **Off** | Faide [[Pro data][sk-faide]]; Dignitas [[Pro][dig-crozz]] |
@@ -149,3 +154,5 @@ Basics: [beginners-guide.md](beginners-guide.md) · Meta: [season-31-meta.md](se
 [ea-forum-audio]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/headphones-and-footsteps/5720315
 [ea-forum-audio2]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/improve-in-game-sounds---how-to/5676306
 [notes-tpv]: video-notes.md#2-timprovision-ultimate-best-settings-guide
+[ms-conv]: https://www.mouse-sensitivity.com/n/overwatch-to-apex-legends/
+[sk-conv]: https://sportskeeda.com/esports/how-convert-overwatch-2-mouse-sensitivity-apex-legends

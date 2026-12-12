@@ -11,14 +11,23 @@ game facts. Each point names its source; links and details are in the [guides](g
 ### Mouse
 | Setting | Value | Source |
 |---|---|---|
-| DPI | **800** | Used by 63% of 86 pros (ProSettings) |
-| In-game sensitivity | **1.2–1.7** at 800 DPI (≈ 960–1360 eDPI) | Pro range: YukaF 960, Faide 1360, Aceu 1440, Timmy 1620 |
+| DPI | **1600** (your choice; 16% of pros use 1600, including Aceu) | ProSettings survey |
+| In-game sensitivity | **0.84**, which matches your Overwatch 2.8 exactly (= 1344 eDPI) | Conversion below |
 | ADS multiplier | **1.0** | Faide |
 | Mouse acceleration | **Off** | Faide, Dignitas |
 | Raw input | **On** | Faide |
 
-If you're unsure, go **lower**: UK pro Wacko says casual players almost always run their
-sensitivity too high. **Once it feels okay, stop changing it** (Dignitas pro CrozzoveR).
+**Your sensitivity, converted from Overwatch:** Apex sensitivity = Overwatch sensitivity × 0.3
+(Overwatch turns 0.0066° per mouse count, Apex 0.022°)
+([mouse-sensitivity.com](https://www.mouse-sensitivity.com/n/overwatch-to-apex-legends/),
+[Sportskeeda](https://sportskeeda.com/esports/how-convert-overwatch-2-mouse-sensitivity-apex-legends)).
+So **2.8 × 0.3 = 0.84** at 1600 DPI. That's about **31 cm of mouse movement per 360° turn**, the
+same as you have now in Overwatch.
+- **1344 eDPI** sits right in the pro range: YukaF 960, **Faide 1360**, Aceu 1440, Timmy 1620.
+- It's inside Dignitas' recommended 20–40 cm per 360°.
+
+**Keep it** for at least a few weeks. Your muscle memory carries straight over, and CrozzoveR's
+advice is to stop changing sensitivity once it feels okay.
 
 ### Keybinds
 | Action | Bind | Source |
