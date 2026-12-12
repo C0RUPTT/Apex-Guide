@@ -5,6 +5,8 @@ players** say and use, plus data on what top-ranked players pick. EA is cited on
 game facts (modes, Ranked costs, patch numbers), never for its own recommendations.
 Last checked **12 December 2026, Season 31 "Cipher"**.
 
+**👉 New here? Read [START-HERE.md](START-HERE.md)**, the whole guide on one page. The pages below have the detail and sources.
+
 1. [Beginner's guide](guides/beginners-guide.md): pros' core advice, which legend to play, aim and recoil, movement, healing, modes and Ranked, and a practice routine.
 2. [Settings guide](guides/settings-guide.md): mouse, video and keybinds from Faide, iiTzTimmy, Aceu, YukaF and a survey of 86 pros.
 3. [Season 31 meta](guides/season-31-meta.md): patch changes, strongest guns and legends, and what top players and ALGS teams pick.
