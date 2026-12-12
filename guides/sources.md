@@ -93,6 +93,11 @@
   - [SenseOS (weapons)](https://senseos.gg/guides/apex-legends/weapons-tier-list/)
   - [PaxJax (weapons)](https://paxjax.com/blog/best-apex-legends-weapons-season-31-tier-list/)
 
+## YouTube
+
+Video guides are listed with their upload dates, channels and chapter lists in
+[youtube-guides.md](youtube-guides.md). All of those details were read from YouTube on 12 December 2026.
+
 ## Community
 
 - [Apex Legends Wiki: Regen (heal values)](https://apexlegends.fandom.com/wiki/Regen)
