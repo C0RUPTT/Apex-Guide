@@ -49,6 +49,7 @@ advice is to stop changing sensitivity once it feels okay.
 ### Video
 | Setting | Value | Source |
 |---|---|---|
+| Resolution | **Your monitor's native resolution, not stretched** (e.g. 1920×1080) | 77% of pros on 1920×1080 (ProSettings); TimProVision calls stretched unnecessary |
 | Field of view | **110** (104 is also fine) | Over half of pros use 110 |
 | FOV ability scaling | **Disabled** | Faide, Timmy, Aceu |
 | Sprint view shake | **Minimal** | Timmy, TimProVision |

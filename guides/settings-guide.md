@@ -81,6 +81,28 @@ The pattern: **low or off for anything that costs frames or adds visual clutter,
 or near the maximum.** For a tutorial on capping FPS, EA documents the `+fps_max` launch option
 [[Game fact][ea-fps]].
 
+### Stretched resolution?
+
+**Recommendation: play at your monitor's native resolution.**
+- **Most pros don't stretch:** ProSettings found 77% of pros on 1920×1080 [[Pro data][ps-guide-old]].
+- A minority do: Hakis and Sweet use **1680×1050 (16:10)**, and ImperialHal **1920×1440 (4:3)**
+  [[Pro data][setup-stretch]].
+- TimProVision plays 16:9 and calls stretched "not necessary" [[Video][notes-tpv]].
+
+**Trade-offs** [[Press][xbit-stretch]] [[Pro data][setup-stretch]]:
+- It makes enemies look **wider**, but doesn't change their hitboxes.
+- You **see less to the sides** even at the same FOV setting.
+- The image is **softer**, and the HUD gets stretched.
+- It takes setup: a custom resolution in your GPU panel, GPU scaling set to full screen,
+  editing `videoconfig.txt` and making it read-only, and Full Screen display mode
+  [[Press][gamerant-stretch]].
+- Players report that game and driver updates sometimes break it [[Community][ea-forum-stretch]].
+
+If you want to try it, setup.gg suggests testing **1680×1050** against native in the Firing
+Range with the same FOV and sensitivity, and keeping whichever makes targets easier to read
+[[Pro data][setup-stretch]]. Your sensitivity number doesn't change, because it's based on
+degrees per mouse count, not on resolution.
+
 ## 3. Keybinds
 
 | Action | Pro binds | Source |
@@ -157,3 +179,7 @@ Basics: [beginners-guide.md](beginners-guide.md) · Meta: [season-31-meta.md](se
 [ms-conv]: https://www.mouse-sensitivity.com/n/overwatch-to-apex-legends/
 [sk-conv]: https://sportskeeda.com/esports/how-convert-overwatch-2-mouse-sensitivity-apex-legends
 [rawinput-cfg]: https://steamcommunity.com/sharedfiles/filedetails/?id=3358097760
+[setup-stretch]: https://www.setup.gg/game/apex-legends/stretched-resolution/
+[xbit-stretch]: https://www.xbitlabs.com/?p=22522
+[gamerant-stretch]: https://gamerant.com/apex-legends-how-play-stretched-resolution/
+[ea-forum-stretch]: https://forums.ea.com/discussions/apex-legends-technical-issues-en/stretch-res-not-working/13771121
