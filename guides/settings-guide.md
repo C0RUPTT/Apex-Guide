@@ -55,7 +55,7 @@ example, Overwatch **2.8** becomes Apex **0.84** at 1600 DPI. That's 1344 eDPI, 
 | Setting | Value | Who |
 |---|---|---|
 | Mouse acceleration | **Off** | Faide [[Pro data][sk-faide]]; Dignitas [[Pro][dig-crozz]] |
-| Raw input | **On** | Faide [[Pro data][sk-faide]] |
+| Raw input | **On**. Not in the menu: set it with the launch option `+m_rawinput 1` [[Community][rawinput-cfg]] | Faide [[Pro data][sk-faide]] |
 | ADS multiplier | **1.0** (Timmy uses 1.05) | Faide [[Pro data][sk-faide]], Timmy [[Pro data][setup-timmy]] |
 
 ## 2. Video
@@ -156,3 +156,4 @@ Basics: [beginners-guide.md](beginners-guide.md) · Meta: [season-31-meta.md](se
 [notes-tpv]: video-notes.md#2-timprovision-ultimate-best-settings-guide
 [ms-conv]: https://www.mouse-sensitivity.com/n/overwatch-to-apex-legends/
 [sk-conv]: https://sportskeeda.com/esports/how-convert-overwatch-2-mouse-sensitivity-apex-legends
+[rawinput-cfg]: https://steamcommunity.com/sharedfiles/filedetails/?id=3358097760

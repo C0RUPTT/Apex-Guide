@@ -15,7 +15,16 @@ game facts. Each point names its source; links and details are in the [guides](g
 | In-game sensitivity | **0.84**, which matches your Overwatch 2.8 exactly (= 1344 eDPI) | Conversion below |
 | ADS multiplier | **1.0** | Faide |
 | Mouse acceleration | **Off** | Faide, Dignitas |
-| Raw input | **On** | Faide |
+| Raw input | **On**: not in the in-game menu; add the launch option `+m_rawinput 1` (see below) | Faide |
+
+**Raw input isn't in Apex's settings menus.** It's a config value. To make sure it's on, add
+`+m_rawinput 1` to the game's launch options:
+- **Steam:** right-click Apex Legends → Properties → General → Launch Options.
+- **EA app:** My Collection → Apex Legends → `...` → View properties → Advanced launch options.
+
+Also turn off **Enhance pointer precision** in Windows (Settings → Bluetooth & devices → Mouse →
+Additional mouse settings → Pointer Options). That's Windows' mouse acceleration, and turning it
+off covers you either way.
 
 **Your sensitivity, converted from Overwatch:** Apex sensitivity = Overwatch sensitivity × 0.3
 (Overwatch turns 0.0066° per mouse count, Apex 0.022°)
