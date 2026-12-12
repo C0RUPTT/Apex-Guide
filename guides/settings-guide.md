@@ -1,8 +1,9 @@
 # Apex Legends: Mouse & Keyboard Settings (from pro players)
 
 Every recommendation here comes from **what professional players actually use**: their published
-configs on ProSettings.net and setup.gg, and ProSettings' survey of 86 pros. It does **not** come
-from EA's suggestions. Checked **12 December 2026 (Season 31)**. Grades are in [sources.md](sources.md).
+configs on ProSettings.net and setup.gg, and ProSettings' survey of 86 pros. The exceptions are
+audio and gameplay settings (sections 4–5), which come from guide creator TimProVision because no
+pro source covers them. Nothing comes from EA's suggestions. Checked **12 December 2026 (Season 31)**. Grades are in [sources.md](sources.md).
 
 **The pros referenced (all on mouse and keyboard):**
 - **Faide**: known for his movement
@@ -94,14 +95,35 @@ to relearn your binds later.
 
 ## 4. Audio
 
-**No pro source found.** No pro publishes audio settings in the sources checked. The only advice
-available is community advice from EA's forums, so take it as that:
-- Use headphones in plain **stereo**, and turn off extra virtual surround (headset software, Dolby,
-  DTS). Players report that it blurs direction, since the game already mixes for headphones.
-  Some players say Windows Sonic helped them, so test it [[Community][ea-forum-audio]] [[Community][ea-forum-audio2]].
-- If your headset has an EQ, players suggest cutting very low bass (under ~100 Hz) and raising
-  the mids, where footsteps sit [[Community][ea-forum-audio]].
+From **TimProVision's** settings video (Aug 2026). He's an established guide creator rather than a
+pro, and audio settings work the same on mouse and keyboard and on controller [[Video][notes-tpv]]:
 
+| Setting | Value |
+|---|---|
+| Master volume | 100 |
+| **Audio mix** | **Focus**: brings out nearby footsteps and action |
+| Output configuration | **Stereo** |
+| Sound effects | 100 |
+| Dialogue volume | 35 |
+| Music volume | 15 |
+| Legend / ping / announcer dialogue | Critical only |
+
+Community advice from EA's forums matches his stereo choice: turn off extra virtual surround
+(headset software, Dolby, DTS), because the game already mixes for headphones
+[[Community][ea-forum-audio]] [[Community][ea-forum-audio2]].
+
+## 5. Gameplay settings
+
+Also from TimProVision; these don't depend on your input [[Video][notes-tpv]]:
+- **Taking damage closes death box: OFF.** He calls it "probably the biggest setting in the game".
+  With it on, getting shot mid armour swap kicks you out of the box.
+- Damage numbers: **Stacking**. Crosshair damage feedback: Off.
+- Weapon auto-cycle on empty: **On**. Always sprint: On.
+- Ping opacity: **Faded**. Minimap rotation: Off. Performance display: On.
+- Reticle colour: a bright custom colour (he uses lime green, RGB 12/255/12).
+- Voice chat: **push to talk**.
+
+Full table: [video-notes.md](video-notes.md#2-timprovision-ultimate-best-settings-guide).
 ---
 
 Basics: [beginners-guide.md](beginners-guide.md) · Meta: [season-31-meta.md](season-31-meta.md) · Sources: [sources.md](sources.md)
@@ -126,3 +148,4 @@ Basics: [beginners-guide.md](beginners-guide.md) · Meta: [season-31-meta.md](se
 [ea-fps]: https://help.ea.com/en/articles/apex-legends/change-and-cap-fps/
 [ea-forum-audio]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/headphones-and-footsteps/5720315
 [ea-forum-audio2]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/improve-in-game-sounds---how-to/5676306
+[notes-tpv]: video-notes.md#2-timprovision-ultimate-best-settings-guide

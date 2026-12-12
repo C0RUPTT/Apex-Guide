@@ -50,8 +50,11 @@ ranks), **Pathfinder** is the most picked legend at about **19%**, followed by *
 **Revenant**. Pathfinder is also #1 at every rank from Silver up [[Data][timesaver]] [[Data][pley-pick]].
 
 **Bottom line:**
-- **Pathfinder**: the top pick among the best players this season.
-- **Wraith** or **Bangalore**: each named by more than one pro, and both are still solid.
+- **Bangalore** (or **Lifeline**) as a first legend: Bangalore is named by both Wacko and
+  ImperialHal, and Dazs explains why both are strong right now [[Video][notes-dazs]].
+- **Pathfinder** once you're comfortable: he's the top pick among the best players this season,
+  but Dazs calls him "a high skill ceiling legend" [[Video][notes-dazs]].
+- **Wraith**: Wacko's main and ImperialHal's most-played legend.
 - Learn **two or three** so you have a backup when a teammate takes your main.
 
 What each class does (game fact) [[Game fact][ea-legends]]:
@@ -75,7 +78,10 @@ What each class does (game fact) [[Game fact][ea-legends]]:
 - **Use the meta guns.** Wacko says not to avoid the strongest weapons just because people online
   complain about them [[Pro][wacko]]. Current strong guns are in
   [season-31-meta.md](season-31-meta.md).
-- **Aim trainer:** CrozzoveR recommends Kovaak's tracking and reaction drills [[Pro][crozz]].
+- **Aim training: the pros disagree.** CrozzoveR recommends Kovaak's tracking and reaction drills
+  [[Pro][crozz]]. HisWattson (2022 ALGS Champion) calls aim trainers "almost a complete waste of
+  time" and plays Overwatch (Soldier: 76) or Marvel Rivals (Hela) instead [[Video][notes-hw]].
+  Both agree that **20–30 minutes a day, consistently**, beats occasional long sessions.
 - **Drills** from Red Bull's guide [[Press][rb-shoot]]:
   - keep your crosshair at head or neck height while moving
   - strafe left and right while aiming
@@ -127,14 +133,16 @@ Put heals on number keys so you don't have to open a menu. Aceu uses 4–9 [[Pro
 
 1. **15–20 min Firing Range warm-up**: recoil on your two main guns, tracking moving dummies
    [[Pro][wacko]] [[Pro][aceu]].
-2. **Mixtape**, for lots of fights and quick respawns while your aim develops [[Game fact][ea-modes]].
+2. **Wildcard or Mixtape (TDM, Control, Gun Run)** until you're comfortable fighting. Dazs
+   recommends this order: these modes, then Trios, then Ranked [[Video][notes-dazs]].
 3. **Battle royale with friends if you can** [[Pro][wacko]]. Take fights instead of hiding
-   [[Pro][hal-tip]].
+   [[Pro][hal-tip]], but after an easy knock, **stay alive instead of chasing**. HisWattson calls
+   chasing one of the most common mistakes in lower ranks [[Video][notes-hw]].
 4. **Don't touch your sensitivity** once it feels okay [[Pro][crozz]].
 
 ---
 
-Settings: [settings-guide.md](settings-guide.md) · Current meta: [season-31-meta.md](season-31-meta.md) · All sources: [sources.md](sources.md)
+Video takeaways (HisWattson, TimProVision, Dazs): [video-notes.md](video-notes.md) · Settings: [settings-guide.md](settings-guide.md) · Current meta: [season-31-meta.md](season-31-meta.md) · All sources: [sources.md](sources.md)
 
 [wacko]: https://www.redbull.com/gb-en/apex-legends-pro-tips-by-wacko
 [aceu]: https://sportskeeda.com/esports/apex-legends-pro-aceu-provides-tips-players-reach-diamond-season-12
@@ -156,3 +164,5 @@ Settings: [settings-guide.md](settings-guide.md) · Current meta: [season-31-met
 [ea-cipher]: https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes
 [ea-terms]: https://help.ea.com/en/articles/apex-legends/terms-guide/
 [wiki-regen]: https://apexlegends.fandom.com/wiki/Regen
+[notes-hw]: video-notes.md#1-hiswattson-this-video-will-make-you-better-at-apex
+[notes-dazs]: video-notes.md#3-dazs-the-fundamentals-new--returning-players-miss

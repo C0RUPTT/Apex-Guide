@@ -11,6 +11,9 @@ cover without vouching for every point they make.
 
 ---
 
+> **Takeaways from three of these videos** (HisWattson, TimProVision and Dazs) are written up from
+> their full transcripts in [video-notes.md](video-notes.md).
+
 ## Watch order for a new mouse and keyboard player
 
 ### 1. Start here: fundamentals
@@ -38,7 +41,8 @@ cover without vouching for every point they make.
   esports.gg [[press][tpv-press]].
 - **Chapters:** gameplay settings · **mouse and key settings (5:08)** · visual settings for FPS
   (11:34) · **audio settings (13:40)**. You can skip the controller part (5:15–10:54).
-- Covers audio, which the [settings guide](settings-guide.md) couldn't source from a pro.
+- **Note:** he plays on controller, and for mouse settings he points viewers to Dazs. Use his
+  gameplay, video and audio settings, which work the same on any input.
 
 **[THE BEST MnK Apex Settings (S28)](https://www.youtube.com/watch?v=lGpGDHJviXU)**
 **District** · Mar 16, 2026 · 11 min · 281K subscribers · 138K views

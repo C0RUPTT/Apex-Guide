@@ -9,4 +9,5 @@ Last checked **12 December 2026, Season 31 "Cipher"**.
 2. [Settings guide](guides/settings-guide.md): mouse, video and keybinds from Faide, iiTzTimmy, Aceu, YukaF and a survey of 86 pros.
 3. [Season 31 meta](guides/season-31-meta.md): patch changes, strongest guns and legends, and what top players and ALGS teams pick.
 4. [YouTube guides](guides/youtube-guides.md): recent video guides from established creators, in a suggested watch order, with dates checked on YouTube.
-5. [Sources](guides/sources.md): every source, how it's used, and the limits of the research.
+5. [Video takeaways](guides/video-notes.md): what HisWattson, TimProVision and Dazs say, summarised from full transcripts, with timestamps and notes where they disagree with the pros.
+6. [Sources](guides/sources.md): every source, how it's used, and the limits of the research.
