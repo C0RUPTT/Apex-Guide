@@ -1,151 +1,122 @@
-# Apex Legends: Settings Guide
+# Apex Legends: Settings Guide (sourced)
 
-Good settings won't make you a better player overnight, but bad ones hold you back. These are
-**starting points**, not rules: change one thing at a time and test it in the Firing Range.
+Each setting links to its source. Source grades are explained in [sources.md](sources.md).
+Checked **12 December 2026 (Season 31)**. Menu names change between seasons.
+
+The overall rule, from EA's own PC guide: for the best performance and FPS, run the game on the
+lowest graphics settings you can [[Official][ea-pc]]. Change one thing at a time and test it in
+the Firing Range.
 
 ---
 
-## 1. Video / graphics (PC)
+## 1. PC video settings
 
-The goal is a high, stable frame rate and a clear picture. Smooth frames matter more than pretty ones.
+### What EA recommends [[Official][ea-pc]]
 
-| Setting | Recommended | Why |
-|---|---|---|
-| Display mode | Full screen | Lowest input delay |
-| Resolution | Your monitor's native | Sharpest image |
-| Field of view (FOV) | 100–110 | See more around you; higher costs some frames |
-| FOV ability scaling | Disabled | Abilities like Octane's stim won't change your FOV mid-fight |
-| V-Sync | Disabled | Removes input lag (use your GPU's G-Sync/FreeSync instead) |
-| NVIDIA Reflex | Enabled (+Boost if you're GPU-limited) | Lower input lag |
-| Adaptive resolution FPS target | 0 (off) | Keeps the image sharp |
-| Anti-aliasing | TSAA or None | TSAA looks cleaner, None is crisper but jaggier |
-| Texture streaming budget | Match your GPU's VRAM (e.g. "Medium (3 GB)") | Too high causes stutter |
-| Texture filtering | Anisotropic 4x–8x | Cheap and clearer at a distance |
-| Ambient occlusion | Disabled | Big FPS cost, little benefit |
-| Sun shadow coverage | Low | Saves frames |
-| Sun shadow detail | Low | Saves frames |
-| Spot shadow detail | Disabled or Low | Saves frames |
-| Volumetric lighting | Disabled | Less haze in your view |
-| Dynamic spot shadows | Disabled | Saves frames |
-| Model detail | Medium–High | Low can make enemies harder to spot at range |
-| Effects detail | Low | Less visual clutter in fights |
-| Impact marks | Disabled | Less clutter |
-| Ragdolls | Low | Saves frames |
+| Setting | EA's recommendation |
+|---|---|
+| Display mode | Full screen (single monitor) |
+| Field of view | 90–110. EA notes 110 is common among competitive players, but it depends on preference and platform |
+| V-Sync | Off, unless you see screen tearing |
+| NVIDIA Reflex | On, if you have an NVIDIA GPU |
+| Anti-aliasing | Off |
+| Shadows, ambient occlusion, volumetric lighting, ragdolls | Low or disabled |
+| Everything else | As low as you can, for maximum FPS |
 
-**Frame rate cap:** cap a little below your monitor's refresh rate (e.g. 141 on a 144 Hz monitor,
-237 on 240 Hz) with VRR on, or use the in-game cap. A steady frame rate feels better than a
-higher one that jumps around.
+### What pros actually use
 
-**Brightness:** turn it up until dark corners and interiors are readable without washing out the sky.
+From individual pro player pages on ProSettings.net [[Pro data][ps-hal]] [[Pro data][ps-timmy]] [[Pro data][ps-faide]] [[Pro data][ps-yukaf]]:
+
+- **FOV:** 104–110 (for example ImperialHal 110, iiTzTimmy 104).
+- **Resolution:** 1920×1080 is the most common; some use 1680×1050 (16:10), 1920×1440 or 2560×1440.
+- These pages are kept up to date to different degrees (from about a month to a year old), so
+  treat them as a snapshot.
+
+Some guides, PCGamesN for example, leave **Texture Streaming Budget** higher if your GPU has
+the VRAM for it (Ultra needs 8 GB) [[Press][pcgn]]. That's the one common exception to
+"everything low".
+
+### FPS, ping and performance
+
+- Turn on **Performance Display** (Gameplay settings) to see your FPS and ping [[Official][ea-pc]].
+- To cap FPS, EA documents the launch option `+fps_max`, set through Steam or the EA app
+  [[Official][ea-fps]].
+- **Ping:** under 100 ms plays fine; under 50 ms is especially good [[Official][ea-pc]]. If you have
+  lag or packet loss, use EA's troubleshooting page [[Official][ea-ping]].
 
 ## 2. Mouse and keyboard
 
-### Sensitivity
-
-- **Mouse DPI:** 400, 800 or 1600 are all fine. Many players use 800.
-- **eDPI** (DPI × in-game sensitivity) between roughly **800 and 1600** suits most people.
-  Example: 800 DPI × 1.2 = 960 eDPI.
-- **ADS sensitivity multiplier:** start at **1.0** for every scope and adjust.
-- **Mouse acceleration:** off (in game and in Windows: turn off "Enhance pointer precision").
-- **Raw input:** on.
-
-**Quick test:** in the Firing Range, track a moving dummy at mid range. If you overshoot, lower
-the sensitivity by ~10%; if you can't keep up, raise it.
-
-### Keybinds worth changing
-
-| Action | Suggested key | Why |
+| Setting | Recommendation | Source |
 |---|---|---|
-| Crouch | Left Ctrl (hold) or C | Easier slides |
-| Tactical | Q | Default and fine |
-| Ultimate | Z | Default and fine |
-| Ping | Middle mouse or a side mouse button | Ping without taking fingers off WASD |
-| Heal: shield battery / med kit | 4 / 5 or mouse side buttons | Heal without opening the menu |
-| Jump | Space plus scroll wheel down | Easier movement tech |
-| Melee | V or a side button | Quick finishing hits |
+| In-game sensitivity | Start at 3.0–5.0 and adjust | [[Official][ea-pc]] |
+| ADS sensitivity multiplier | 1.0 | [[Official][ea-pc]] |
+| Mouse acceleration | Off | [[Official][ea-pc]] |
+| eDPI (DPI × sensitivity) | Pros sit around 880–1620; several at 960 (e.g. YukaF 960, ImperialHal 880, iiTzTimmy 1620) | [[Pro data][ps-hal]] [[Pro data][ps-timmy]] [[Pro data][ps-yukaf]] |
 
-Turn on **Auto sprint** so you don't have to hold Shift.
+So at 800 DPI, a sensitivity of 1.2 gives 960 eDPI, the same as several pros. EA's 3.0–5.0
+range assumes a lower DPI (at 400 DPI, 3.0 = 1200 eDPI).
 
-## 3. Controller (PlayStation, Xbox, Switch, PC with controller)
+## 3. Controller (console, or PC with a controller)
 
-### Basic settings
+From EA's controls and settings pages [[Official][ea-controls]] [[Official][ea-pc]] [[Official][ea-aim]]:
 
-| Setting | Starting point |
+| Setting | Recommendation |
 |---|---|
-| Button layout | Default, or "Ninja" to slide/crouch with the right stick (R3) |
-| Look sensitivity | 4 |
-| ADS look sensitivity | 3 |
-| Response curve | Classic (or Linear once you're comfortable) |
-| Look deadzone | Small (raise it only if your view drifts by itself) |
-| Vibration | Off (it shakes your aim slightly) |
+| Response curve | **Classic** if you're new: slower input and extra "stickiness" steady your aim. Many competitive players use **Linear**, which reacts more directly but makes stick drift more noticeable |
+| Look sensitivity / ADS | **4 / 3** (3 is the default ADS value); some competitive players use this |
+| Aim assist | **Leave it on.** It's on by default for controllers, and EA advises against turning it off |
+| Button layout | Presets: Default, Button Jumper, Button Puncher, Evolved, Grenadier, or a custom layout |
+
+PlayStation's guide suggests trying a different layout early. **Button Puncher** (which swaps
+crouch and melee) is a common choice [[Official partner][ps]].
 
 ### Advanced Look Controls (ALC)
 
-ALC gives you much finer control. Once the basics feel natural, try:
+ALC is under Settings → Controller → Movement/Aiming → Enable ALC Settings
+[[Official][ea-controls]]. Turning it on disables the normal look settings
+[[Community][ea-forum-alc]]. The ALC sensitivity scale is different too (it goes up to 500 instead of
+8), so your old values don't carry over [[Community][ea-forum-alc2]].
 
-| ALC setting | Starting point |
-|---|---|
-| Custom look controls | On |
-| Response curve | 0–5 (lower = more linear) |
-| Yaw speed (horizontal) | 160–300 |
-| Pitch speed (vertical) | 120–200 |
-| Turning extra yaw | 0–200 |
-| Turning ramp-up time | 0–10% |
-| Turning ramp-up delay | 0–10% |
-| ADS yaw / pitch speed | 80–130 / 70–100 |
-| Look deadzone | as low as you can without drift |
-| Outer threshold | 1–2% |
+**No specific ALC numbers are recommended here.** No official or verified pro source
+publishes a standard ALC preset, and guides that list values contradict each other. Most guides
+call ALC optional, and some pros stay on standard controls for consistency
+[[Press][exputer]]. Learn on Classic 4/3 first.
 
-Adjust in the Firing Range: if you can't turn quickly enough to face someone behind you, raise
-yaw/extra yaw; if your aim feels twitchy when you're aiming down sights, lower ADS speeds.
+## 4. Audio
 
-Consider **paddles** (or claw grip) so you can jump, crouch and aim without taking your thumb off
-the right stick.
+There's no official EA audio preset. This is community advice from EA's forums, so judge it as
+that [[Community][ea-forum-audio]]:
 
-## 4. Gameplay settings
+- **Use headphones in plain stereo.** The game's audio is already mixed for headphones, so extra
+  virtual surround (headset software, Dolby, DTS, Windows Sonic) can make it harder to tell where
+  sounds come from. Players disagree on Windows Sonic: some report it helped
+  [[Community][ea-forum-audio2]]. Try both and keep the one where you can place footsteps best.
+- If your headset has an EQ, players suggest cutting very low bass (under ~100 Hz), which
+  abilities flood, and raising mids, where footsteps sit [[Community][ea-forum-audio]].
 
-| Setting | Recommended |
-|---|---|
-| Damage numbers | Stacking |
-| Ping opacity | Default or Faded |
-| Crosshair color | A bright color you don't see in the maps (e.g. green/cyan) |
-| Interact / reload | Separate buttons on controller to avoid reloading when you wanted to loot |
-| Auto-sprint | On |
-| Hop-up popup / weapon details | On while learning |
-| Streamer mode | Hide names if you stream |
+## 5. What was removed from the earlier version of this guide
 
-## 5. Audio
-
-Sound wins fights in Apex: footsteps, reloads and abilities tell you where enemies are.
-
-- Use **headphones**.
-- **Master volume:** high enough to hear footsteps clearly. **Music: 0–10%**,
-  **Lobby music: as you like**, **Dialogue: 30–50%** so voice lines don't drown footsteps.
-- On PC, turn off Windows "Spatial sound" enhancements unless you've tested them; on console,
-  PlayStation 3D audio or Windows Sonic can help — try both.
-
-## 6. Network
-
-- Play on the **closest data center** (it can be chosen in the lobby / settings).
-- Use a **wired connection** if you can.
-- Turn on the **performance display** (on PC: Settings → Gameplay → Performance Display) to watch
-  FPS and ping.
-
-## 7. Console-specific tips
-
-- **Performance mode / 120 Hz:** turn on the console's 120 Hz output (and the game's 120 Hz option
-  on current-gen consoles) if your TV supports it.
-- Turn on the TV's **Game Mode** to cut input delay.
-- **FOV 100–110** applies on console too.
-
-## 8. How to tune
-
-1. Change **one** setting.
-2. Test it for 10–15 minutes in the Firing Range and a few matches.
-3. Keep it if it feels better; revert if not.
-4. Don't change sensitivity every day — muscle memory needs consistency.
+The earlier version had specific values (an ALC table, a full keybind table, audio slider
+percentages, frame-cap numbers) that weren't backed by a credible source, so they were removed
+rather than presented as facts.
 
 ---
 
-New to the game? Start with [beginners-guide.md](beginners-guide.md).
-Menu names and options change between seasons; the names here match recent versions of the game.
+Basics: [beginners-guide.md](beginners-guide.md) · Meta: [season-31-meta.md](season-31-meta.md) · Sources: [sources.md](sources.md)
+
+[ea-pc]: https://help.ea.com/en/articles/apex-legends/best-settings-pc/
+[ea-fps]: https://help.ea.com/en/articles/apex-legends/change-and-cap-fps/
+[ea-ping]: https://help.ea.com/en/articles/apex-legends/troubleshoot-ping-packet-loss-lag/
+[ea-controls]: https://help.ea.com/en/articles/apex-legends/pc-and-controller-settings/
+[ea-aim]: https://help.ea.com/en/articles/apex-legends/aim-assist/
+[ps]: https://www.playstation.com/en-gb/games/apex-legends/tips-to-win-in-apex-legends/
+[ps-hal]: https://prosettings.net/players/imperialhal/
+[ps-timmy]: https://prosettings.net/players/iitztimmy/
+[ps-faide]: https://prosettings.net/players/faide/
+[ps-yukaf]: https://prosettings.net/players/yukaf/
+[pcgn]: https://www.pcgamesn.com/apex-legends/best-settings-pc-steam-deck
+[exputer]: https://exputer.com/guides/settings/apex-alc/
+[ea-forum-alc]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/advanced-look-controls-help/5244591
+[ea-forum-alc2]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/alc-advanced-look-controls-value-help-/5544719
+[ea-forum-audio]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/headphones-and-footsteps/5720315
+[ea-forum-audio2]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/improve-in-game-sounds---how-to/5676306
