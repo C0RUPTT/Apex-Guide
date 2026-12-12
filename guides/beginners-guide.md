@@ -1,86 +1,98 @@
-# Apex Legends: Beginner's Guide (sourced)
+# Apex Legends: Beginner's Guide (from pro players)
 
-Every recommendation here links to where it came from. Sources are graded in
-[sources.md](sources.md): **[Official]** is EA / Respawn, **[Pro]** is a professional player,
-**[Press]** is gaming press, **[Community]** is player forums. Where sources disagree, both are given.
+**Where the advice comes from:** every recommendation (which legends to play, how to practise,
+how to fight) comes from **professional players** or from **what top-ranked players actually
+pick**. EA is cited only for plain game facts, like which modes exist or what Ranked costs, never
+for its opinions. Grades are in [sources.md](sources.md).
 
-Checked: **12 December 2026, Season 31 "Cipher"**. Legends, weapons and maps change every season,
-so check the date before you trust any detail.
+Checked: **12 December 2026, Season 31 "Cipher"**, written for **mouse and keyboard**.
+For settings, see [settings-guide.md](settings-guide.md).
+
+> **Note on dates:** pros rarely write beginner guides, so some of their advice comes from
+> interviews a few seasons old. Fundamentals (aim, sensitivity, warm-ups, teamwork) don't go out of
+> date. Anything tied to a season (specific legends or guns) is checked against current data in
+> [season-31-meta.md](season-31-meta.md).
 
 ---
 
-## 1. Where to start (modes for new players)
+## 1. The pros' core advice
 
-EA splits modes into **Core** (Unranked and Ranked battle royale) and **Freestyle** (Wildcard,
-Bot Royale, Mixtape) [[Official][ea-modes]]. A good order for a new player:
+1. **Warm up every session.** UK pro **Wacko** spends 15–20 minutes in the Firing Range before
+   playing [[Pro][wacko]]. **Aceu** says warm-ups are the habit most players skip [[Pro][aceu]].
+2. **Lower your sensitivity.** Wacko says casual players usually run it far too high, and a lower
+   one builds muscle memory [[Pro][wacko]]. Dignitas pro **CrozzoveR** says to pick a sensitivity
+   and stop changing it [[Pro][crozz]]. Pro values are in [settings-guide.md](settings-guide.md).
+3. **Take fights to get better.** **ImperialHal** (2023 ALGS Champion and MVP [[Bio][hal-wiki]]) said in May
+   2023 that hiding until the end may earn Ranked points but won't make you a better player. He
+   said to take as many fights as you can to build your gun skill and fundamentals
+   [[Pro][hal-tip]]. He later argued Ranked should punish dying early *more*
+   [[Pro][hal-punish]], so take fights to learn, but don't throw away games you could place well in.
+4. **Play with people you know.** Wacko says coordination matters more than anything, and you
+   lose it with random teammates [[Pro][wacko]].
+5. **Movement is what sets you apart.** CrozzoveR: "Movement is really important, it's what will
+   set you apart from the average player with good aim" [[Pro][crozz]].
+6. **Placement matters more than kills in Ranked.** Aceu says you're rewarded more for where you
+   place than for kills [[Pro][aceu]]. This fits with ImperialHal's point: take fights to *learn*,
+   but don't throw your placement away.
 
-1. **Training**: the built-in tutorial for new players [[Official][ea-modes]].
-2. **Firing Range**: test every weapon and legend at no risk. EA recommends warming up there
-   before matches [[Official][ea-tips]], and Red Bull's beginner guide makes it the first place to
-   learn movement and the weapon and ammo systems [[Press][redbull]].
-3. **Bot Royale**: a smaller map against bots while you learn how the game works. It only gives
-   XP until account level 10 [[Official][ea-howto]] [[Official][ea-modes]].
-4. **Wildcard**: about 15-minute matches with 30 players, simplified looting, and auto-healing
-   out of combat [[Official][ea-modes]]. Red Bull suggests it as a step before full battle royale
-   [[Press][redbull]].
-5. **Unranked Trios**: EA's beginner guide says to play Unranked before Ranked
-   [[Official][ea-modes]]. Your hidden skill rating from Unranked Trios sets where you start
-   when you do play Ranked [[Official][ea-ranked]].
+## 2. Which legend to play
 
-**Mixtape** (Team Deathmatch, Control and similar modes, rotating every hour) gives you lots of
-fights and quick respawns [[Official][ea-modes]].
+**Pro picks:**
 
-## 2. How a match works
-
-- **Dropping:** for your first few rounds, EA says to stay with the Jumpmaster until you're close
-  to the ground, and to avoid landing where lots of players are, because you're more likely to be
-  killed early [[Official][ea-howto]].
-- **Looting and healing:** there's no automatic healing in Core modes. You use items to restore
-  health and shields [[Official][ea-guns]].
-- **Survive, don't chase kills:** the longer your squad survives, the more XP you earn, and
-  reviving teammates earns XP too [[Official][ea-howto]]. Pro player Aceu gave the same advice for
-  Ranked: placement is rewarded more than kills [[Pro][aceu]].
-
-## 3. Picking a legend
-
-There are five classes, and each class has its own perk [[Official][ea-legends]]:
-
-| Class | Role (EA's description) | Class perk |
+| Pro | Legends they recommend or main | Source (date) |
 |---|---|---|
-| Assault | Combat-focused | More ammo per stack; opens the hidden compartment in supply bins |
-| Skirmisher | Fast, mobile fighting | Gets out of fights faster; sees where Care Packages are landing |
-| Recon | Tracks enemies, gathers intel | Survey Beacons reveal all enemy positions |
-| Controller | Holds areas, sets traps | Ring Consoles show the next ring |
-| Support | Helps and heals the squad | Any squad member can craft Ally Banners |
+| Wacko | **Wraith** (his main), **Bangalore**, **Lifeline** | [[Pro][wacko]] (older interview) |
+| ImperialHal | **Catalyst** first pick for Ranked, then **Loba**, **Valkyrie**, **Bangalore** | [[Pro][hal-ranked]] (Season 16) |
+| ImperialHal | Most played all-time: **Wraith**, **Horizon**, then Octane and Pathfinder | [[Pro][hal-top10]] |
 
-**Beginner picks from EA:** Bangalore, Lifeline and Wraith [[Official][ea-howto]].
-**How many to learn:** EA says to focus on two or three favourites instead of trying everyone
-[[Official][ea-howto]]. Tom's Guide suggests at least three, so you have a backup when a teammate
-takes your main [[Press][toms]].
-**Use your abilities:** PlayStation's guide says to use your ability at least once per fight to
-learn where it works best, and to learn how legends complement each other
-[[Official partner][ps]].
+**What top players pick right now (Season 31 data):** in **Master and Predator** (the top
+ranks), **Pathfinder** is the most picked legend at about **19%**, followed by **Loba** and
+**Revenant**. Pathfinder is also #1 at every rank from Silver up [[Data][timesaver]] [[Data][pley-pick]].
 
-For which legends are strongest *right now*, see [season-31-meta.md](season-31-meta.md).
+**Bottom line:**
+- **Pathfinder**: the top pick among the best players this season.
+- **Wraith** or **Bangalore**: each named by more than one pro, and both are still solid.
+- Learn **two or three** so you have a backup when a teammate takes your main.
 
-## 4. Weapons, ammo and loot
+What each class does (game fact) [[Game fact][ea-legends]]:
 
-- **Start with assault rifles and SMGs.** EA's beginner guide recommends getting used to them
-  first [[Official][ea-howto]].
-- **Ammo types:** each gun uses matching ammo, and the gun's colour shows which type. Light ammo
-  fires faster but hits for less, heavy ammo fires slower but hits harder, and energy ammo has
-  faster bullets with less drop. Shotgun, sniper, Mythic ammo and arrows complete the list
-  [[Official][ea-guns]].
-- **Attachments:** hop-ups change how a gun behaves. **Corrupted** attachments are stronger but
-  have drawbacks, and a gun can only hold one [[Official][ea-guns]].
-- **Learn recoil in the Firing Range.** Recoil patterns are mostly fixed, so spraying at a wall
-  shows you each gun's pattern. Practise long range there to see bullet drop
-  [[Community][ea-forum-range]].
+| Class | Class perk |
+|---|---|
+| Assault | More ammo per stack; opens the hidden compartment in supply bins |
+| Skirmisher | Gets out of fights faster; sees where Care Packages are landing |
+| Recon | Survey Beacons reveal all enemy positions |
+| Controller | Ring Consoles show the next ring |
+| Support | Any squad member can craft Ally Banners |
 
-## 5. Healing
+## 3. Aim and shooting (pro advice)
 
-Heal amounts and use times come from the community wiki [[Community wiki][wiki-regen]]. Sources
-disagree slightly on some times, given here as ranges.
+- **Learn recoil in the Firing Range.** **Aceu** practises recoil with no barrel attachment, so
+  he feels the gun's full kick [[Pro][aceu-recoil]].
+- **Barrel stabilizer and stock matter most** on most guns, because they cut recoil the most
+  [[Pro][crozz]].
+- **Sights:** CrozzoveR prefers a red dot or a 2x HCOG, so you can see where your bullets go
+  vertically. Hipfire works well at close-to-medium range [[Pro][crozz]].
+- **Use the meta guns.** Wacko says not to avoid the strongest weapons just because people online
+  complain about them [[Pro][wacko]]. Current strong guns are in
+  [season-31-meta.md](season-31-meta.md).
+- **Aim trainer:** CrozzoveR recommends Kovaak's tracking and reaction drills [[Pro][crozz]].
+- **Drills** from Red Bull's guide [[Press][rb-shoot]]:
+  - keep your crosshair at head or neck height while moving
+  - strafe left and right while aiming
+  - snap between targets
+  - practise shooting while sliding
+
+## 4. Movement
+
+- **Bind jump to mouse wheel down** as well as Space, like Timmy and Aceu do. It's what advanced
+  movement such as tap-strafing is built on. See [settings-guide.md](settings-guide.md#3-keybinds).
+- Learn the basics first (slide, slide-jump, climbing), then advanced tech. CrozzoveR credits
+  solo queue with building his movement alongside his aim [[Pro][crozz]].
+
+## 5. Healing (game facts)
+
+There's no automatic healing in battle royale [[Game fact][ea-guns]]. Heal values and use times are
+from the community wiki, and sources differ slightly on timings [[Community wiki][wiki-regen]].
 
 | Item | Restores | Use time |
 |---|---|---|
@@ -90,68 +102,57 @@ disagree slightly on some times, given here as ranges.
 | Med Kit | Full health | ~8 s |
 | Phoenix Kit | Full health and shield | ~10 s |
 
-Healing takes time, so heal where you won't be interrupted [[Press][dt]]. EA's fighting advice
-applies here too: if you can't break line of sight within a couple of steps, you're too exposed
-[[Official][ea-tips]].
+Put heals on number keys so you don't have to open a menu. Aceu uses 4–9 [[Pro data][setup-aceu]].
 
-## 6. Moving
+## 6. Modes and Ranked (game facts)
 
-- **Holster your weapon** to run faster, especially when you need to get back into the ring
-  [[Official][ea-howto]].
-- **Use launch pads and ziplines** to rotate [[Official][ea-howto]].
-- **Practise moving while you shoot** in the Firing Range: turn on dummy movement and strafing
-  under "Customize Range", and you can make the dummies shoot back [[Community][ea-forum-range]].
+**Modes** [[Game fact][ea-modes]]:
+- **Firing Range:** practice, and where the pros warm up.
+- **Bot Royale:** battle royale against bots. XP stops at account level 10.
+- **Mixtape:** Team Deathmatch-style modes with quick respawns, which means lots of fights.
+- **Unranked / Ranked:** the main battle royale modes.
 
-## 7. Teamwork and communication
+**Ranked** [[Game fact][ea-ranked]] [[Game fact][ea-cipher]]:
+- There's a level requirement. EA pages say level 20 or 50, so check in game.
+- You start in **Rookie**, which costs 0 RP to enter.
+- RP comes from placement plus kills and assists.
+- In Season 31, Diamond+ lobbies ban two legends each match.
 
-- **Ping everything.** On PC, hold the mouse wheel; on console, use the right bumper
-  [[Official][ea-howto]]. Pinging lets you talk to your team without a mic [[Press][toms]].
-- **Stay with your squad** while looting and fighting [[Press][dt]] [[Official][ea-howto]].
-- **Learn the lingo** [[Official][ea-terms]]:
-  - **Cracked**: a player's armour is broken, so damage goes straight to health. Push.
-  - **Third party**: a third squad joins a fight between two others. Finish fights and heal fast.
-  - **Thirst**: finishing a knocked player.
+**Terms** [[Game fact][ea-terms]]:
+- **Cracked**: a player's armour is broken.
+- **Third party**: another squad joins your fight.
+- **Thirst**: finishing a knocked player.
 
-## 8. Ranked, when you're ready
+## 7. Practice routine (built from the pros' advice)
 
-From EA's Ranked help page [[Official][ea-ranked]] and the Season 31 patch notes [[Official][ea-cipher]]:
-
-- There's an account level requirement. Newer EA pages say level 20, older ones level 50, so
-  check in game [[Official][ea-modes]].
-- You start in **Rookie**, which costs **0 RP** to enter. Entry costs then rise by tier: Bronze
-  10, Silver 20, Gold 38, Platinum 48, Diamond 65, Master/Predator 90.
-- RP comes from **placement plus kills and assists**. Heals and revives give none. Finishing in
-  the top half earns RP back.
-- If your squad is 2+ tiers below the lobby ("Challenger"), entry costs 30% less.
-- **Season 31:** in Diamond and above, two legends are banned each match, picked from
-  players' ban requests.
-
-## 9. A practice routine built from the sources
-
-1. A few minutes in the **Firing Range** before you queue: your main gun's recoil, plus resetting
-   behind cover [[Official][ea-tips]] [[Pro][aceu]] (Aceu calls warm-ups the habit most players skip).
-2. **Bot Royale / Wildcard** until looting, healing and pinging feel automatic
-   [[Official][ea-howto]] [[Press][redbull]].
-3. **Unranked Trios**, focused on staying with the squad and surviving instead of kills
-   [[Official][ea-howto]] [[Community][ea-forum-range]].
-4. **Ranked**, starting in Rookie, which costs nothing to enter [[Official][ea-ranked]].
+1. **15–20 min Firing Range warm-up**: recoil on your two main guns, tracking moving dummies
+   [[Pro][wacko]] [[Pro][aceu]].
+2. **Mixtape**, for lots of fights and quick respawns while your aim develops [[Game fact][ea-modes]].
+3. **Battle royale with friends if you can** [[Pro][wacko]]. Take fights instead of hiding
+   [[Pro][hal-tip]].
+4. **Don't touch your sensitivity** once it feels okay [[Pro][crozz]].
 
 ---
 
 Settings: [settings-guide.md](settings-guide.md) · Current meta: [season-31-meta.md](season-31-meta.md) · All sources: [sources.md](sources.md)
 
-[ea-howto]: https://help.ea.com/en/articles/apex-legends/how-to-play/
-[ea-tips]: https://help.ea.com/ca/help/apex-legends/apex-legends/apex-legends-tips/
-[ea-modes]: https://help.ea.com/en/articles/apex-legends/game-modes/
+[wacko]: https://www.redbull.com/gb-en/apex-legends-pro-tips-by-wacko
+[aceu]: https://sportskeeda.com/esports/apex-legends-pro-aceu-provides-tips-players-reach-diamond-season-12
+[aceu-recoil]: https://www.dexerto.com/apex-legends/aceu-shows-best-way-to-master-recoil-in-apex-legends-1848209/
+[crozz]: http://dignitas.gg/articles/news/apex-legends/13589/improving-your-aim-in-apex-legends-ft.-dig-crozzover
+[hal-tip]: https://www.dexerto.com/apex-legends/imperialhal-reveals-top-tip-to-improve-in-apex-legends-season-17-after-ranked-changes-2146088/
+[hal-punish]: https://www.dexerto.com/apex-legends/imperialhal-wants-apex-legends-ranked-to-be-more-punishing-to-improve-matches-2248748/
+[hal-wiki]: https://en.wikipedia.org/wiki/ImperialHal
+[hal-ranked]: https://www.dexerto.com/apex-legends/imperialhal-reveals-best-characters-for-ranked-in-apex-legends-season-16-2073289/
+[hal-top10]: https://www.dexerto.com/apex-legends/apex-legends-pro-imperialhal-reveals-his-top-10-most-played-legends-of-all-time-2194052/
+[timesaver]: https://timesaver.gg/blog/apex-legends-tier-list
+[pley-pick]: https://pley.gg/apex-legends/apex-legends-pick-rates/
+[rb-shoot]: https://www.redbull.com/gb-en/apex-legends-shooting-tips-guide
+[setup-aceu]: https://www.setup.gg/aceu-apex-legends-setup/
 [ea-legends]: https://help.ea.com/en/articles/apex-legends/abilities/
 [ea-guns]: https://help.ea.com/en/articles/apex-legends/guns-and-weapons/
-[ea-terms]: https://help.ea.com/en/articles/apex-legends/terms-guide/
+[ea-modes]: https://help.ea.com/en/articles/apex-legends/game-modes/
 [ea-ranked]: https://help.ea.com/en/articles/apex-legends/ranked/
 [ea-cipher]: https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes
-[ps]: https://www.playstation.com/en-gb/games/apex-legends/tips-to-win-in-apex-legends/
-[redbull]: https://www.redbull.com/au-en/how-to-learn-apex-legends
-[toms]: https://www.tomsguide.com/uk/news/apex-legends-beginners-guide
-[dt]: https://www.digitaltrends.com/gaming/apex-legends-beginners-guide/
-[aceu]: https://sportskeeda.com/esports/apex-legends-pro-aceu-provides-tips-players-reach-diamond-season-12
-[ea-forum-range]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/firing-range-routines/5343581
+[ea-terms]: https://help.ea.com/en/articles/apex-legends/terms-guide/
 [wiki-regen]: https://apexlegends.fandom.com/wiki/Regen

@@ -1,82 +1,101 @@
-# Sources and how they're graded
+# Sources and how they're used
 
-Every recommendation in these guides links to one of the sources below. Sources are graded so you
-know how much weight to give each one.
+## The rule
 
-| Grade | Meaning | Trust |
-|---|---|---|
-| **[Official]** | EA / Respawn help pages, patch notes, designer's notes | Highest: this is the developer |
-| **[Official partner]** | Platform holder (PlayStation) | High |
-| **[Pro]** / **[Pro data]** | Professional players, or their published settings | High for settings, as a snapshot |
-| **[Data]** | Pick-rate statistics (Apex Legends Status, reported by other sites) | Good for "what's popular"; numbers vary by date and mode |
-| **[Press]** | Gaming press and guide sites | Medium: used for opinions (tier lists) or to back up official info |
-| **[Community]** / **[Community wiki]** | EA forums, the Fandom wiki | Lowest: used only where nothing official exists, and labelled |
+- **Advice** (which legends, which settings, how to practise and fight) comes only from
+  **professional players** or from **data on what top-ranked players pick**.
+- **EA / Respawn** is used only for **game facts**: what modes exist, Ranked entry costs, and
+  exact numbers in the patch notes. It is never used for its own recommendations.
+- **Press** is used for tier-list opinions (clearly marked) and as the outlet reporting a pro's
+  words (for example a Dexerto article about something ImperialHal said on stream).
+- **Community** (forums, wiki) is used only where nothing better exists, and is labelled.
 
-## How the research was done (and its limits)
+| Tag | Meaning |
+|---|---|
+| **[Pro]** | A professional player's own words or advice |
+| **[Pro data]** | A pro's published settings, or a survey of pro settings |
+| **[Data]** | Pick-rate statistics (Apex Legends Status, reported by other sites) |
+| **[Game fact]** / **[Official]** | EA / Respawn, for mechanics and patch numbers only |
+| **[Press]** | Gaming press: tier-list opinions, or reporting on pros |
+| **[Community]** | Forums or wiki: used where nothing else exists |
+| **[Bio]** | Background on who a pro is |
+
+## Limits of this research
 
 - Researched on **12 December 2026**, during Season 31 "Cipher".
-- The research environment couldn't open several sites directly (ea.com, prosettings.net and others
-  were blocked by its network settings, and some sites refuse automated requests). Those pages'
-  content was read through web search extracts, and each claim is linked to the original page so
-  you can check it yourself.
-- Where sources conflicted (Ranked level requirement, heal timings), both versions are given.
-- Claims that couldn't be confirmed against an official source are marked **Unconfirmed** or left out.
-- Nothing is the author's own opinion presented as fact. Where a guide says "for a new player,
-  this means…", it's drawing a conclusion from the linked sources.
+- The research environment couldn't open several sites directly, so their content was read through
+  web search extracts. Each claim links to its original page so you can check it.
+- **Pros rarely write beginner guides.** Some pro advice comes from interviews a few seasons old.
+  These are marked with dates, and anything season-specific is checked against current data.
+- Published pro settings change. The setup sites were last checked between mid-2026 and
+  December 2026.
 
-## Official (EA / Respawn)
+## Pro players: advice
 
-- [Apex Legends: Cipher Patch Notes (Season 31)](https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes)
-- [Cipher Designer's Notes](https://www.ea.com/games/apex-legends/apex-legends/news/31-0-designers-notes)
-- [How to play Apex Legends as a beginner](https://help.ea.com/en/articles/apex-legends/how-to-play/)
-- [How to get better at Apex Legends](https://help.ea.com/ca/help/apex-legends/apex-legends/apex-legends-tips/)
-- [Every game mode and how they work](https://help.ea.com/en/articles/apex-legends/game-modes/)
-- [Legend guide: classes, abilities, and tips](https://help.ea.com/en/articles/apex-legends/abilities/)
-- [Guns and weapons guide](https://help.ea.com/en/articles/apex-legends/guns-and-weapons/)
-- [Terms you need to know](https://help.ea.com/en/articles/apex-legends/terms-guide/)
-- [How Ranked works](https://help.ea.com/en/articles/apex-legends/ranked/)
-- [Best settings on PC](https://help.ea.com/en/articles/apex-legends/best-settings-pc/)
-- [Controls for PC and console](https://help.ea.com/en/articles/apex-legends/pc-and-controller-settings/)
-- [Aim assist](https://help.ea.com/en/articles/apex-legends/aim-assist/)
-- [Show, change and cap FPS](https://help.ea.com/en/articles/apex-legends/change-and-cap-fps/)
-- [Troubleshoot ping, packet loss and lag](https://help.ea.com/en/articles/apex-legends/troubleshoot-ping-packet-loss-lag/)
+- **Wacko** (UK pro): [Red Bull, "How to play like UK pro Wacko"](https://www.redbull.com/gb-en/apex-legends-pro-tips-by-wacko)
+- **ImperialHal** (2023 ALGS Champion & MVP, [bio](https://en.wikipedia.org/wiki/ImperialHal)):
+  - [Top tip after the Season 17 Ranked changes (May 2023)](https://www.dexerto.com/apex-legends/imperialhal-reveals-top-tip-to-improve-in-apex-legends-season-17-after-ranked-changes-2146088/)
+  - [Wants Ranked to be more punishing](https://www.dexerto.com/apex-legends/imperialhal-wants-apex-legends-ranked-to-be-more-punishing-to-improve-matches-2248748/)
+  - [Best characters for Ranked (Season 16)](https://www.dexerto.com/apex-legends/imperialhal-reveals-best-characters-for-ranked-in-apex-legends-season-16-2073289/)
+  - [Top 10 most-played legends](https://www.dexerto.com/apex-legends/apex-legends-pro-imperialhal-reveals-his-top-10-most-played-legends-of-all-time-2194052/)
+- **Aceu**:
+  - [Tips to reach Diamond (Season 12)](https://sportskeeda.com/esports/apex-legends-pro-aceu-provides-tips-players-reach-diamond-season-12)
+  - [Best way to master recoil](https://www.dexerto.com/apex-legends/aceu-shows-best-way-to-master-recoil-in-apex-legends-1848209/)
+- **CrozzoveR** (Dignitas pro):
+  - [Improving your aim in Apex Legends](http://dignitas.gg/articles/news/apex-legends/13589/improving-your-aim-in-apex-legends-ft.-dig-crozzover)
+  - [Dignitas: Getting started with an aim trainer](https://dignitas.gg/articles/getting-started-with-an-aim-trainer)
 
-## Official partner
+## Pro data: settings
 
-- [PlayStation: Tips to win in Apex Legends](https://www.playstation.com/en-gb/games/apex-legends/tips-to-win-in-apex-legends/)
+- [ProSettings: Best settings guide, 86 pros](https://prosettings.net/guides/apex-legends-options/) · [older edition](https://prosettings.net/best-apex-legends-settings-options-guide/)
+- Faide:
+  - [ProSettings](https://prosettings.net/players/faide/)
+  - [pley.gg (June 2026)](https://pley.gg/apex-legends/faide-settings/)
+  - [Sportskeeda](https://www.sportskeeda.com/esports/faide-apex-legends-settings-configuration-keybinds-sensitivity)
+  - [Dot Esports keybinds](https://dotesports.com/apex-legends/news/faides-apex-legends-settings-and-keybinds)
+- iiTzTimmy:
+  - [ProSettings](https://prosettings.net/players/iitztimmy/)
+  - [setup.gg](https://www.setup.gg/iitztimmy-apex-legends-setup/)
+  - [WASDLife](https://wasdlife.com/pros/iitztimmy-apex-legends-settings/)
+- Aceu: [setup.gg](https://www.setup.gg/aceu-apex-legends-setup/)
+- YukaF: [ProSettings](https://prosettings.net/players/yukaf/)
+- ImperialHal (not used for mouse settings, because sources conflict):
+  - [GameRiv](https://gameriv.com/imperialhals-updated-apex-legends-settings/)
+  - [Boostmatch](https://boostmatch.gg/blog/apex-legends/articles/apex-legends-pro-settings)
+- ALGS team compositions: [Apex Legends Status, ALGS Y6 Split 2 Playoffs](https://apexlegendsstatus.com/algs/Y6-Split2/ALGS-Playoffs/Global/Overview)
 
-## Pro players and pro settings
+## Data: pick rates
 
-- ProSettings.net player pages: [ImperialHal](https://prosettings.net/players/imperialhal/),
-  [iiTzTimmy](https://prosettings.net/players/iitztimmy/), [Faide](https://prosettings.net/players/faide/),
-  [YukaF](https://prosettings.net/players/yukaf/)
-- [Aceu's tips for reaching Diamond (Sportskeeda, Season 12 era)](https://sportskeeda.com/esports/apex-legends-pro-aceu-provides-tips-players-reach-diamond-season-12)
-
-## Data
-
-- [timesaver.gg tier list with Apex Legends Status pick rates (Dec 10, 2026)](https://timesaver.gg/blog/apex-legends-tier-list)
+- [timesaver.gg, with Apex Legends Status pick rates (10 Dec 2026)](https://timesaver.gg/blog/apex-legends-tier-list)
 - [pley.gg pick rates, Season 31](https://pley.gg/apex-legends/apex-legends-pick-rates/)
+
+## Game facts (EA / Respawn)
+
+- [Cipher patch notes (Season 31)](https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes)
+- [Cipher Designer's Notes](https://www.ea.com/games/apex-legends/apex-legends/news/31-0-designers-notes)
+- [Game modes](https://help.ea.com/en/articles/apex-legends/game-modes/)
+- [Legend classes](https://help.ea.com/en/articles/apex-legends/abilities/)
+- [Guns and weapons](https://help.ea.com/en/articles/apex-legends/guns-and-weapons/)
+- [Ranked](https://help.ea.com/en/articles/apex-legends/ranked/)
+- [Terms](https://help.ea.com/en/articles/apex-legends/terms-guide/)
+- [Capping FPS](https://help.ea.com/en/articles/apex-legends/change-and-cap-fps/)
 
 ## Press
 
-- [Red Bull: How to learn Apex Legends](https://www.redbull.com/au-en/how-to-learn-apex-legends)
-- [Tom's Guide: Beginner's guide](https://www.tomsguide.com/uk/news/apex-legends-beginners-guide)
-- [Digital Trends: Beginner's guide](https://www.digitaltrends.com/gaming/apex-legends-beginners-guide/)
-- [PCGamesN: Best settings](https://www.pcgamesn.com/apex-legends/best-settings-pc-steam-deck)
-- [eXputer: ALC settings](https://exputer.com/guides/settings/apex-alc/)
-- [esports.gg: Season 31 patch notes](https://esports.gg/news/apex-legends/apex-legends-season-31-release-date-and-patch-notes-crypto-rework-revenant-and-lifeline-buffs/)
-- [esports.gg: Season 31 tier list](https://esports.gg/guides/apex-legends/apex-legends-tier-list/)
-- [GameRiv: Season 31 patch notes](https://gameriv.com/apex-legends-season-31-patch-notes/)
-- [Pocket Tactics: Tier list](https://www.pockettactics.com/apex-legends/tier-list)
-- [RankedBoost: Tier list](https://rankedboost.com/apex-legends/tier-list/)
-- [SenseOS: Weapons tier list S31](https://senseos.gg/guides/apex-legends/weapons-tier-list/)
-- [PaxJax: Best weapons S31](https://paxjax.com/blog/best-apex-legends-weapons-season-31-tier-list/)
+- [Red Bull: Shooting tips](https://www.redbull.com/gb-en/apex-legends-shooting-tips-guide)
+- Season 31 coverage:
+  - [esports.gg patch notes](https://esports.gg/news/apex-legends/apex-legends-season-31-release-date-and-patch-notes-crypto-rework-revenant-and-lifeline-buffs/)
+  - [GameRiv patch notes](https://gameriv.com/apex-legends-season-31-patch-notes/)
+- Tier lists:
+  - [Pocket Tactics](https://www.pockettactics.com/apex-legends/tier-list)
+  - [esports.gg](https://esports.gg/guides/apex-legends/apex-legends-tier-list/)
+  - [RankedBoost](https://rankedboost.com/apex-legends/tier-list/)
+  - [SenseOS (weapons)](https://senseos.gg/guides/apex-legends/weapons-tier-list/)
+  - [PaxJax (weapons)](https://paxjax.com/blog/best-apex-legends-weapons-season-31-tier-list/)
 
 ## Community
 
 - [Apex Legends Wiki: Regen (heal values)](https://apexlegends.fandom.com/wiki/Regen)
-- EA forums: [Firing Range routines](https://forums.ea.com/discussions/apex-legends-general-discussion-en/firing-range-routines/5343581),
-  [Headphones and footsteps](https://forums.ea.com/discussions/apex-legends-general-discussion-en/headphones-and-footsteps/5720315),
-  [Improve in-game sounds](https://forums.ea.com/discussions/apex-legends-general-discussion-en/improve-in-game-sounds---how-to/5676306),
-  [ALC help](https://forums.ea.com/discussions/apex-legends-general-discussion-en/advanced-look-controls-help/5244591),
-  [ALC values help](https://forums.ea.com/discussions/apex-legends-general-discussion-en/alc-advanced-look-controls-value-help-/5544719)
+- EA forums, audio:
+  - [Headphones and footsteps](https://forums.ea.com/discussions/apex-legends-general-discussion-en/headphones-and-footsteps/5720315)
+  - [Improve in-game sounds](https://forums.ea.com/discussions/apex-legends-general-discussion-en/improve-in-game-sounds---how-to/5676306)

@@ -4,7 +4,7 @@ Checked **12 December 2026**. Season 31 launched on **3 November 2026** [[Offici
 The meta changes with every patch, so this page will go out of date. Grades are explained in
 [sources.md](sources.md).
 
-**For a new player:** the meta matters much less than the basics in
+**For a new player:** the meta matters much less than the fundamentals in
 [beginners-guide.md](beginners-guide.md). It's still useful to know which guns and legends you'll
 run into, and which are good picks.
 
@@ -61,8 +61,9 @@ From the official changes above, plus weapon tier lists that agree with each oth
 - It's a **burst-weapon season**, and the **Hemlok** is back as a strong floor rifle.
 - The **Peacekeeper** is one of the clear winners of the patch.
 - The **Prowler** is still strong up close but weaker at range.
-- For a new player, EA's general advice still applies: **get comfortable with ARs and SMGs first**
-  [[Official][ea-howto]]. Burst weapons are harder to use, because you have to time the bursts.
+- For a new player, Wacko's advice applies: **use the meta guns**, and don't avoid them because
+  people online complain [[Pro][wacko]]. Burst weapons are harder to use, because you have to
+  time the bursts.
 
 ## 4. Legends: who's strong
 
@@ -82,22 +83,26 @@ From the official changes above, plus weapon tier lists that agree with each oth
 are top tier in every list checked, and **Seer** and **Mad Maggie** are near the top in most
 [[Press][pockettactics]] [[Press][esportsgg-tier]] [[Press][rankedboost]].
 
-### What this means for a new player
+### What top players and pros do
 
-- **Pathfinder** is the most picked legend at almost every rank. He's a Skirmisher, the class
-  built for getting in and out of fights quickly [[Official][ea-legends]].
-- **Lifeline** is one of EA's beginner picks [[Official][ea-howto]] and was buffed this season
-  [[Press][esportsgg-s31]]. She's a forgiving, team-focused choice.
-- **Bangalore and Wraith**, EA's other beginner picks [[Official][ea-howto]], are still solid
-  and easy to learn.
-- Don't chase the tier list. EA's advice is to get good at two or three legends
-  [[Official][ea-howto]].
+- **Pathfinder** is the most picked legend among the best players this season (about 19% in
+  Master/Predator, and #1 from Silver up) [[Data][timesaver]]. He's a Skirmisher, the class
+  built for getting in and out of fights quickly [[Game fact][ea-legends]].
+- **Loba** and **Revenant** are next at the top ranks [[Data][timesaver]].
+- In **pro tournaments (ALGS)**, teams build squads around team utility, for example Alter,
+  Crypto and Seer, or Newcastle, Rampart and Wraith [[Pro data][algs-meta]]. Those squads rely on
+  coordinated team play, so don't copy them for solo queue.
+- Pro-named legends that are still solid: **Bangalore** (recommended by both Wacko and
+  ImperialHal) and **Wraith** (Wacko's main and ImperialHal's most-played)
+  [[Pro][wacko]] [[Pro][hal-ranked]].
 
 ---
 
 [ea-cipher]: https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes
 [ea-designer]: https://www.ea.com/games/apex-legends/apex-legends/news/31-0-designers-notes
-[ea-howto]: https://help.ea.com/en/articles/apex-legends/how-to-play/
+[wacko]: https://www.redbull.com/gb-en/apex-legends-pro-tips-by-wacko
+[hal-ranked]: https://www.dexerto.com/apex-legends/imperialhal-reveals-best-characters-for-ranked-in-apex-legends-season-16-2073289/
+[algs-meta]: https://apexlegendsstatus.com/algs/Y6-Split2/ALGS-Playoffs/Global/Overview
 [ea-legends]: https://help.ea.com/en/articles/apex-legends/abilities/
 [esportsgg-s31]: https://esports.gg/news/apex-legends/apex-legends-season-31-release-date-and-patch-notes-crypto-rework-revenant-and-lifeline-buffs/
 [gameriv]: https://gameriv.com/apex-legends-season-31-patch-notes/

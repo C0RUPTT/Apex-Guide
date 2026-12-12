@@ -1,122 +1,128 @@
-# Apex Legends: Settings Guide (sourced)
+# Apex Legends: Mouse & Keyboard Settings (from pro players)
 
-Each setting links to its source. Source grades are explained in [sources.md](sources.md).
-Checked **12 December 2026 (Season 31)**. Menu names change between seasons.
+Every recommendation here comes from **what professional players actually use**: their published
+configs on ProSettings.net and setup.gg, and ProSettings' survey of 86 pros. It does **not** come
+from EA's suggestions. Checked **12 December 2026 (Season 31)**. Grades are in [sources.md](sources.md).
 
-The overall rule, from EA's own PC guide: for the best performance and FPS, run the game on the
-lowest graphics settings you can [[Official][ea-pc]]. Change one thing at a time and test it in
-the Firing Range.
+**The pros referenced (all on mouse and keyboard):**
+- **Faide**: known for his movement
+- **iiTzTimmy**
+- **Aceu**: former pro, now a content creator
+- **YukaF**: Japanese pro
+
+ImperialHal isn't used for mouse settings. Settings sites disagree about his current mouse
+setup, and one reports he now mostly plays on controller [[Press][gameriv-hal]] [[Press][boost-hal]].
+
+How to use this: copy a pro's setup as a **starting point**, then adjust one thing at a time in
+the Firing Range. Dignitas pro CrozzoveR's advice is to **stop changing your sensitivity once
+it's set** [[Pro][dig-crozz]].
 
 ---
 
-## 1. PC video settings
+## 1. Mouse
 
-### What EA recommends [[Official][ea-pc]]
+### Survey of 86 pros [[Pro data][ps-guide]]
 
-| Setting | EA's recommendation |
+| DPI | Share of pros |
 |---|---|
-| Display mode | Full screen (single monitor) |
-| Field of view | 90–110. EA notes 110 is common among competitive players, but it depends on preference and platform |
-| V-Sync | Off, unless you see screen tearing |
-| NVIDIA Reflex | On, if you have an NVIDIA GPU |
-| Anti-aliasing | Off |
-| Shadows, ambient occlusion, volumetric lighting, ragdolls | Low or disabled |
-| Everything else | As low as you can, for maximum FPS |
+| **800** | **63%** |
+| 1600 | 16% |
+| 400 | 14% |
 
-### What pros actually use
+### Individual pros
 
-From individual pro player pages on ProSettings.net [[Pro data][ps-hal]] [[Pro data][ps-timmy]] [[Pro data][ps-faide]] [[Pro data][ps-yukaf]]:
+| Pro | DPI | Sens | eDPI (DPI × sens) | ADS multiplier | Source |
+|---|---|---|---|---|---|
+| YukaF | n/a | n/a | 960 | n/a | [[Pro data][ps-yukaf]] |
+| Faide | 1700 | 0.8 | 1360 | 1.0 | [[Pro data][ps-faide]] [[Pro data][pley-faide]] |
+| Aceu | 1600 | 0.9 | 1440 | n/a | [[Pro data][setup-aceu]] |
+| iiTzTimmy | 1800 | 0.9 | 1620 | 1.05 | [[Pro data][setup-timmy]] [[Pro data][ps-timmy]] |
 
-- **FOV:** 104–110 (for example ImperialHal 110, iiTzTimmy 104).
-- **Resolution:** 1920×1080 is the most common; some use 1680×1050 (16:10), 1920×1440 or 2560×1440.
-- These pages are kept up to date to different degrees (from about a month to a year old), so
-  treat them as a snapshot.
+YukaF's DPI and in-game sensitivity weren't in the search results, only his eDPI.
 
-Some guides, PCGamesN for example, leave **Texture Streaming Budget** higher if your GPU has
-the VRAM for it (Ultra needs 8 GB) [[Press][pcgn]]. That's the one common exception to
-"everything low".
+**Recommendation:** use **800 DPI** (what most pros use) and pick a sensitivity that puts you
+in the pros' range of about **960–1620 eDPI**, for example **800 DPI × 1.2–1.7**. If you're unsure,
+go lower. UK pro Wacko says casual players usually run their sensitivity too high, and that a lower
+one builds muscle memory faster [[Pro][redbull-wacko]]. Dignitas recommends about 20–40 cm of mouse
+movement per full 360° turn and a large mousepad [[Pro][dig-crozz]] [[Pro][dig-aim]].
 
-### FPS, ping and performance
-
-- Turn on **Performance Display** (Gameplay settings) to see your FPS and ping [[Official][ea-pc]].
-- To cap FPS, EA documents the launch option `+fps_max`, set through Steam or the EA app
-  [[Official][ea-fps]].
-- **Ping:** under 100 ms plays fine; under 50 ms is especially good [[Official][ea-pc]]. If you have
-  lag or packet loss, use EA's troubleshooting page [[Official][ea-ping]].
-
-## 2. Mouse and keyboard
-
-| Setting | Recommendation | Source |
+| Setting | Value | Who |
 |---|---|---|
-| In-game sensitivity | Start at 3.0–5.0 and adjust | [[Official][ea-pc]] |
-| ADS sensitivity multiplier | 1.0 | [[Official][ea-pc]] |
-| Mouse acceleration | Off | [[Official][ea-pc]] |
-| eDPI (DPI × sensitivity) | Pros sit around 880–1620; several at 960 (e.g. YukaF 960, ImperialHal 880, iiTzTimmy 1620) | [[Pro data][ps-hal]] [[Pro data][ps-timmy]] [[Pro data][ps-yukaf]] |
+| Mouse acceleration | **Off** | Faide [[Pro data][sk-faide]]; Dignitas [[Pro][dig-crozz]] |
+| Raw input | **On** | Faide [[Pro data][sk-faide]] |
+| ADS multiplier | **1.0** (Timmy uses 1.05) | Faide [[Pro data][sk-faide]], Timmy [[Pro data][setup-timmy]] |
 
-So at 800 DPI, a sensitivity of 1.2 gives 960 eDPI, the same as several pros. EA's 3.0–5.0
-range assumes a lower DPI (at 400 DPI, 3.0 = 1200 eDPI).
+## 2. Video
 
-## 3. Controller (console, or PC with a controller)
+| Setting | What pros use | Source |
+|---|---|---|
+| Field of view | **110**: over half of pros; the average is 107. Faide and Aceu use 110, Timmy 104 | [[Pro data][ps-guide]] [[Pro data][pley-faide]] [[Pro data][setup-aceu]] [[Pro data][ps-timmy]] |
+| FOV ability scaling | **Disabled** (Faide, Timmy, Aceu) | [[Pro data][pley-faide]] [[Pro data][ps-timmy]] [[Pro data][setup-aceu]] |
+| Resolution | 1920×1080 is most common (Timmy, Aceu); Faide uses 2560×1440 | [[Pro data][ps-guide-old]] [[Pro data][setup-aceu]] [[Pro data][ps-faide]] |
+| Display mode | Full screen (Aceu) | [[Pro data][setup-aceu]] |
+| V-Sync | **Off** (Timmy) | [[Pro data][ps-timmy]] |
+| NVIDIA Reflex | **Enabled + Boost** (Faide, Timmy) | [[Pro data][pley-faide]] [[Pro data][ps-timmy]] |
+| Anti-aliasing | **None** (the survey's recommendation; Faide, Timmy) | [[Pro data][ps-guide]] [[Pro data][ps-faide]] [[Pro data][ps-timmy]] |
+| Texture streaming budget | **Medium** (the survey; Faide: Medium 3 GB). Timmy: Very Low 2 GB | [[Pro data][ps-guide]] [[Pro data][ps-faide]] [[Pro data][ps-timmy]] |
+| Ambient occlusion | **Disabled** (Faide, Timmy) | [[Pro data][ps-faide]] [[Pro data][ps-timmy]] |
+| Shadows / spot shadows | **Low** (Faide) | [[Pro data][ps-faide]] |
+| Volumetric lighting | **Off** (Faide) | [[Pro data][ps-faide]] |
+| Model detail | **High** (Faide) | [[Pro data][ps-faide]] |
+| Texture filtering | Faide: bilinear; Timmy: anisotropic 16x | [[Pro data][ps-faide]] [[Pro data][ps-timmy]] |
+| Sprint view shake | **Minimal** (Timmy) | [[Pro data][ps-timmy]] |
 
-From EA's controls and settings pages [[Official][ea-controls]] [[Official][ea-pc]] [[Official][ea-aim]]:
+The pattern: **low or off for anything that costs frames or adds visual clutter, with field of view at
+or near the maximum.** For a tutorial on capping FPS, EA documents the `+fps_max` launch option
+[[Game fact][ea-fps]].
 
-| Setting | Recommendation |
-|---|---|
-| Response curve | **Classic** if you're new: slower input and extra "stickiness" steady your aim. Many competitive players use **Linear**, which reacts more directly but makes stick drift more noticeable |
-| Look sensitivity / ADS | **4 / 3** (3 is the default ADS value); some competitive players use this |
-| Aim assist | **Leave it on.** It's on by default for controllers, and EA advises against turning it off |
-| Button layout | Presets: Default, Button Jumper, Button Puncher, Evolved, Grenadier, or a custom layout |
+## 3. Keybinds
 
-PlayStation's guide suggests trying a different layout early. **Button Puncher** (which swaps
-crouch and melee) is a common choice [[Official partner][ps]].
+| Action | Pro binds | Source |
+|---|---|---|
+| **Jump** | **Mouse wheel down** (Timmy, Aceu; Faide as a second bind), as well as Space | [[Pro data][ps-timmy]] [[Pro data][setup-aceu]] [[Pro data][ps-faide-kb]] |
+| Crouch | **Hold on L-Ctrl** plus toggle on C (Aceu); Timmy uses C | [[Pro data][setup-aceu]] [[Pro data][ps-timmy]] |
+| Sprint | L-Shift (Timmy, Aceu) | [[Pro data][ps-timmy]] [[Pro data][setup-aceu]] |
+| Heals | **Number keys**: Aceu puts healing items on 4–9; Faide uses 4 for his selected heal | [[Pro data][setup-aceu]] [[Pro data][dot-faide]] |
+| Tactical / ultimate | Timmy: 3 / 4 | [[Pro data][wasd-timmy]] |
+| Melee | Mouse 4, a side button (Timmy) | [[Pro data][wasd-timmy]] |
+| Interact | E (Timmy, Aceu) | [[Pro data][wasd-timmy]] [[Pro data][setup-aceu]] |
 
-### Advanced Look Controls (ALC)
-
-ALC is under Settings → Controller → Movement/Aiming → Enable ALC Settings
-[[Official][ea-controls]]. Turning it on disables the normal look settings
-[[Community][ea-forum-alc]]. The ALC sensitivity scale is different too (it goes up to 500 instead of
-8), so your old values don't carry over [[Community][ea-forum-alc2]].
-
-**No specific ALC numbers are recommended here.** No official or verified pro source
-publishes a standard ALC preset, and guides that list values contradict each other. Most guides
-call ALC optional, and some pros stay on standard controls for consistency
-[[Press][exputer]]. Learn on Classic 4/3 first.
+**Why jump on the scroll wheel?** Scrolling sends many jump inputs very quickly, which makes advanced
+movement such as tap-strafing possible. Pros are generally assumed to have it set up
+[[Community][ps-faide-kb]]. You don't need it on day one, but binding it now means you won't have
+to relearn your binds later.
 
 ## 4. Audio
 
-There's no official EA audio preset. This is community advice from EA's forums, so judge it as
-that [[Community][ea-forum-audio]]:
-
-- **Use headphones in plain stereo.** The game's audio is already mixed for headphones, so extra
-  virtual surround (headset software, Dolby, DTS, Windows Sonic) can make it harder to tell where
-  sounds come from. Players disagree on Windows Sonic: some report it helped
-  [[Community][ea-forum-audio2]]. Try both and keep the one where you can place footsteps best.
-- If your headset has an EQ, players suggest cutting very low bass (under ~100 Hz), which
-  abilities flood, and raising mids, where footsteps sit [[Community][ea-forum-audio]].
-
-## 5. What was removed from the earlier version of this guide
-
-The earlier version had specific values (an ALC table, a full keybind table, audio slider
-percentages, frame-cap numbers) that weren't backed by a credible source, so they were removed
-rather than presented as facts.
+**No pro source found.** No pro publishes audio settings in the sources checked. The only advice
+available is community advice from EA's forums, so take it as that:
+- Use headphones in plain **stereo**, and turn off extra virtual surround (headset software, Dolby,
+  DTS). Players report that it blurs direction, since the game already mixes for headphones.
+  Some players say Windows Sonic helped them, so test it [[Community][ea-forum-audio]] [[Community][ea-forum-audio2]].
+- If your headset has an EQ, players suggest cutting very low bass (under ~100 Hz) and raising
+  the mids, where footsteps sit [[Community][ea-forum-audio]].
 
 ---
 
 Basics: [beginners-guide.md](beginners-guide.md) · Meta: [season-31-meta.md](season-31-meta.md) · Sources: [sources.md](sources.md)
 
-[ea-pc]: https://help.ea.com/en/articles/apex-legends/best-settings-pc/
-[ea-fps]: https://help.ea.com/en/articles/apex-legends/change-and-cap-fps/
-[ea-ping]: https://help.ea.com/en/articles/apex-legends/troubleshoot-ping-packet-loss-lag/
-[ea-controls]: https://help.ea.com/en/articles/apex-legends/pc-and-controller-settings/
-[ea-aim]: https://help.ea.com/en/articles/apex-legends/aim-assist/
-[ps]: https://www.playstation.com/en-gb/games/apex-legends/tips-to-win-in-apex-legends/
-[ps-hal]: https://prosettings.net/players/imperialhal/
-[ps-timmy]: https://prosettings.net/players/iitztimmy/
+[ps-guide]: https://prosettings.net/guides/apex-legends-options/
+[ps-guide-old]: https://prosettings.net/best-apex-legends-settings-options-guide/
 [ps-faide]: https://prosettings.net/players/faide/
+[ps-faide-kb]: https://prosettings.net/players/faide/
+[ps-timmy]: https://prosettings.net/players/iitztimmy/
 [ps-yukaf]: https://prosettings.net/players/yukaf/
-[pcgn]: https://www.pcgamesn.com/apex-legends/best-settings-pc-steam-deck
-[exputer]: https://exputer.com/guides/settings/apex-alc/
-[ea-forum-alc]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/advanced-look-controls-help/5244591
-[ea-forum-alc2]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/alc-advanced-look-controls-value-help-/5544719
+[pley-faide]: https://pley.gg/apex-legends/faide-settings/
+[sk-faide]: https://www.sportskeeda.com/esports/faide-apex-legends-settings-configuration-keybinds-sensitivity
+[dot-faide]: https://dotesports.com/apex-legends/news/faides-apex-legends-settings-and-keybinds
+[setup-aceu]: https://www.setup.gg/aceu-apex-legends-setup/
+[setup-timmy]: https://www.setup.gg/iitztimmy-apex-legends-setup/
+[wasd-timmy]: https://wasdlife.com/pros/iitztimmy-apex-legends-settings/
+[boost-hal]: https://boostmatch.gg/blog/apex-legends/articles/apex-legends-pro-settings
+[gameriv-hal]: https://gameriv.com/imperialhals-updated-apex-legends-settings/
+[redbull-wacko]: https://www.redbull.com/gb-en/apex-legends-pro-tips-by-wacko
+[dig-crozz]: http://dignitas.gg/articles/news/apex-legends/13589/improving-your-aim-in-apex-legends-ft.-dig-crozzover
+[dig-aim]: https://dignitas.gg/articles/getting-started-with-an-aim-trainer
+[ea-fps]: https://help.ea.com/en/articles/apex-legends/change-and-cap-fps/
 [ea-forum-audio]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/headphones-and-footsteps/5720315
 [ea-forum-audio2]: https://forums.ea.com/discussions/apex-legends-general-discussion-en/improve-in-game-sounds---how-to/5676306
