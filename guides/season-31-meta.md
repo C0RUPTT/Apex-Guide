@@ -49,9 +49,12 @@ your team or avoid it, but don't wander into it alone.
 **Ranked:** two legends are banned per match in Diamond+ lobbies, chosen in proportion to
 players' ban requests [[Official][ea-designer]].
 
-> **Unconfirmed:** some third-party sites report a further Prowler/Nemesis nerf around
-> 9 December 2026 (extra recoil, smaller magazines) [[Press][senseos]]. I couldn't find it in
-> EA's official notes, so it's not counted here. Check the in-game patch notes.
+**9 December 2026 update** [[Dev note][dec9-dev]] [[Press][pley-dec9]]:
+- **C.A.R.** nerfed: damage 14 → 13, slower reload, worse hipfire past ~10 m.
+- **Nemesis** nerfed again: more recoil randomness, every magazine 4 rounds smaller (base 20 → 16).
+- **The Prowler was not changed** in this patch.
+
+Full loadout advice is in [loadouts.md](loadouts.md).
 
 ## 3. Weapons: what that means
 
@@ -113,3 +116,5 @@ are top tier in every list checked, and **Seer** and **Mad Maggie** are near the
 [pockettactics]: https://www.pockettactics.com/apex-legends/tier-list
 [esportsgg-tier]: https://esports.gg/guides/apex-legends/apex-legends-tier-list/
 [rankedboost]: https://rankedboost.com/apex-legends/tier-list/
+[dec9-dev]: https://x.com/ApexLiveComms/status/2130770274098532372
+[pley-dec9]: https://pley.gg/apex-legends/respawn-cut-c-a-r-damage-and-nemesis-magazines-in-apex-legends/

@@ -114,8 +114,11 @@ Turn off any virtual surround in your headset software.
    them (Dazs).
 8. **Always know your fallback cover** before you need it (Dazs).
 9. **Use the strongest guns.** Don't avoid them because people complain about them (Wacko).
-   This season: the **Hemlok** is back on the floor, the **Peacekeeper** was buffed, and the
-   **Prowler** and **Nemesis** were nerfed (official patch notes).
+   This season: the **Hemlok** is back on the floor and the **Peacekeeper** was buffed. The
+   **Prowler**, **Nemesis** and **C.A.R.** were nerfed (official patch notes and the Dec 9 update).
+   **Starter loadout:** an **R-99 or Alternator** for close range plus a **Hemlok** for mid range.
+   Attachments: get a **barrel stabilizer and stock** first (CrozzoveR), and take an **Overflowing
+   Magazine** if you find a Corrupted one. Details in [loadouts.md](guides/loadouts.md).
 10. **Match your guns to the lobby:** close-range guns when teams are dying fast, ammo-efficient
     guns (30-30, G7 Scout) when the game is slow (Dazs).
 
