@@ -5,6 +5,8 @@ players** say and use, plus data on what top-ranked players pick. EA is cited on
 game facts (modes, Ranked costs, patch numbers), never for its own recommendations.
 Last checked **12 December 2026, Season 31 "Cipher"**.
 
+**Playing right now?** Open [cheatsheet.html](cheatsheet.html), a one-screen cheat sheet.
+
 **👉 New here? Read [START-HERE.md](START-HERE.md)**, the whole guide on one page. The pages below have the detail and sources.
 
 1. [Beginner's guide](guides/beginners-guide.md): pros' core advice, which legend to play, aim and recoil, movement, healing, modes and Ranked, and a practice routine.
